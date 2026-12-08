@@ -1,0 +1,11 @@
+# Pliki tworzone przez Nextflow (można je odtworzyć)
+work/
+.nextflow/
+.nextflow.log*
+results/
+reports/
+
+# Duże dane wejściowe (odczyty FASTQ nie trafiają do repo)
+reads/*.fastq.gz
+
+.DS_Store
