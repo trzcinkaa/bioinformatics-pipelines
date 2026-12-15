@@ -41,7 +41,7 @@ queries + genomes -> blastn -> filtres -> mlst -> mergeres -> unique -> tree
 
 ```bash
 # 1. get the repository
-git clone https://github.com/marysiat57-cloud/cautious-train.git/tree/main/nextflow
+git clone https://github.com/trzcinkaa/cautious-train.git
 cd cautious-train
 
 # 2. create and activate the environment with Nextflow
@@ -117,7 +117,7 @@ interpreted as MLST misclassifications without checking sample metadata.
 
 ## Authors
 
-Maria Trzcińska ([@marysiat57-cloud](https://github.com/marysiat57-cloud))
+Maria Trzcińska ([@trzcinkaa](https://github.com/trzcinkaa))
 Piotr Ślęzak
 Piotr Michnal
 

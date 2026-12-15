@@ -32,4 +32,3 @@ cd rnaseq
 nextflow run main.nf -resume
 ```
 
-*W trakcie realizacji.*
