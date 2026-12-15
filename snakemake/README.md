@@ -76,8 +76,8 @@ by Snakemake when the pipeline is run with `--sdm conda`.
 
 ```bash
 # 1. get the repository
-git clone https://github.com/trzcinkaa/cautious-train.git
-cd cautious-train
+git clone https://github.com/trzcinkaa/bioinformatics-pipelines.git
+cd bioinformatics-pipelines
 
 # 2. create and activate the environment with Snakemake
 conda env create --file envs/powb-snake.yml

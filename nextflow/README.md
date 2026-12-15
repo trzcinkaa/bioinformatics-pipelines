@@ -41,8 +41,8 @@ queries + genomes -> blastn -> filtres -> mlst -> mergeres -> unique -> tree
 
 ```bash
 # 1. get the repository
-git clone https://github.com/trzcinkaa/cautious-train.git
-cd cautious-train
+git clone https://github.com/trzcinkaa/bioinformatics-pipelines.git
+cd bioinformatics-pipelines
 
 # 2. create and activate the environment with Nextflow
 conda env create --file envs/powb-next.yml
